@@ -876,7 +876,10 @@ window.SITE_DATA = {
       "credits": "",
       "exhibitions": [],
       "themes": [],
-      "descriptionKo": ""
+      "descriptionKo": "",
+      "hover": {
+        "length": 1
+      }
     }
   ],
   "studies": [
