@@ -1078,7 +1078,7 @@ window.SITE_DATA = {
       "kind": "publication",
       "title": "Time of Materiality: A Study on Representing the Materiality of Joseon-Era Tteoljam Using Generative Artificial Intelligence",
       "venue": "한국컴퓨터게임학회",
-      "note": "Young-Ho Kim,Ye-Bon Park,Do-Yeon Lee,Bo-A Rhee. (2026). Time of Materiality: A Study on Representing the Materiality of Joseon-Era Tteoljam Using Generative Artificial Intelligence. 한국컴퓨터게임학회논문지, 39(9), 14-22. 10.22819/kscg.2026.39.9.002",
+      "note": "",
       "href": "",
       "images": [],
       "related": [
