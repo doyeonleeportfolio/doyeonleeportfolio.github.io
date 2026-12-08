@@ -918,7 +918,7 @@ window.SITE_DATA = {
       "media": [],
       "description": "",
       "links": [],
-      "status": "ongoing",
+      "status": "completed",
       "keywords": [
         "Kente",
         "traditional textiles",
