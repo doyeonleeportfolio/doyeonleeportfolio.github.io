@@ -990,7 +990,9 @@ window.SITE_DATA = {
       "related": [
         "rose-for-media-facade"
       ],
-      "images": []
+      "images": [
+        "content/media/media-facade-project-jangmiwon-traditional-market/2026-12-08-105151.png"
+      ]
     },
     {
       "id": "unveiling-and-breathing-resonance-showcase",
