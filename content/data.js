@@ -853,33 +853,6 @@ window.SITE_DATA = {
       "description": "This project expands the momentary sensations of drinking tea into the realms of sight and sound. Beyond being a simple beverage, tea is a synesthetic medium that encapsulates scent, taste, temperature, and even the landscape of its origin. This work seeks to elevate the experience of tea — traditionally confined to taste and smell — into a multifaceted visual and auditory dimension.\n\nThe core concept of the work lies in the 'Materiality' of the elements that constitute tea. Physical components such as tea leaves, powder, pulp, moisture, light, and temperature serve as the starting point of the exploration. By intertwining these with the environmental characteristics of the tea's origin, the work reinterprets the abstract emotions and impressions felt while drinking tea into a sensory visual language.\n\nThe narrative follows a sequence: 'The Space of Growth → The Raw Material → The Sensation of Consumption.' While based on the intuitively recognizable forms and textures of the raw ingredients, the work goes beyond mere representation. By integrating abstract movements of light and sound, it offers an expanded experience to the audience. This allows viewers to preview the character of the tea through their senses before drinking it or to have their sensations amplified while consuming it.",
       "descriptionKo": "",
       "links": []
-    },
-    {
-      "id": "media-facade-project-jangmiwon-traditional-market-2",
-      "title": "Media Facade Project | Jangmiwon Traditional Market",
-      "year": "2025",
-      "cover": "",
-      "media": [
-        {
-          "type": "video",
-          "src": "content/media/media-facade-project-jangmiwon-traditional-market-2/compressed.mp4",
-          "caption": ""
-        }
-      ],
-      "description": "",
-      "links": [],
-      "medium": "",
-      "duration": "",
-      "format": "",
-      "role": "",
-      "tools": "",
-      "credits": "",
-      "exhibitions": [],
-      "themes": [],
-      "descriptionKo": "",
-      "hover": {
-        "length": 1
-      }
     }
   ],
   "studies": [
